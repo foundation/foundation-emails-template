@@ -1,3 +1,5 @@
+> **This project is no longer maintained.** This repository is archived and read-only. Foundation for Emails continues as [Inky](https://github.com/foundation/inky).
+
 # Foundation for Emails Template
 
 [![devDependency Status](https://david-dm.org/zurb/foundation-emails-template/dev-status.svg)](https://david-dm.org/zurb/foundation-emails-template#info=devDependencies)
